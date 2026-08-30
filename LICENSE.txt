@@ -1,0 +1,3 @@
+FlowTwin Round 2 prototype — competition submission candidate.
+
+Unless otherwise stated by the competition organizer, this repository is provided for evaluation and demonstration purposes. Third-party dependencies remain under their respective licenses.
